@@ -6,6 +6,20 @@ I build scalable web and mobile applications with modern technologies and produc
 
 ---
 
+## 📊 GitHub Stats
+
+![Gaurav's GitHub stats](https://github-readme-stats.vercel.app/api?username=gauravshresthh&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=gauravshresthh&layout=compact&theme=tokyonight)
+
+---
+
+## 🔥 Contribution Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=gauravshresthh&theme=tokyonight)
+
+---
+
 ## 🔭 Currently Working On
 - Building scalable SaaS platforms
 - Mobile apps using React Native & Expo
