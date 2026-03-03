@@ -64,8 +64,8 @@ I build scalable web and mobile applications with modern technologies and produc
 
 ## 📫 How To Reach Me
 - GitHub: https://github.com/gauravshresthh
-- LinkedIn: (add your link)
-- Email: (add your email)
+- LinkedIn: https://www.linkedin.com/in/gaurav-shrestha-b15a741b7/
+- Email: gauravshresthh@gmail.com
 
 ---
 
