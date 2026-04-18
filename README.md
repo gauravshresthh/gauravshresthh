@@ -82,4 +82,4 @@ REST APIs • Authentication Systems • CI/CD • Production Deployments
 ---
 
 ## ⚡ Fun Fact
-I focus on shipping clean, scalable, production-ready systems — not just writing code.
+I focus on shipping clean, scalable, production-ready systems, not just writing code.
