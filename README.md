@@ -76,7 +76,7 @@ REST APIs • Authentication Systems • CI/CD • Production Deployments
 
 ## 📫 Connect With Me
 - GitHub: https://github.com/gauravshresthh  
-- LinkedIn: https://www.linkedin.com/in/gaurav-shrestha-b15a741b7/  
+- LinkedIn: https://www.linkedin.com/in/gauravshresthh
 - Email: gauravshresthh@gmail.com  
 
 ---
