@@ -17,20 +17,22 @@ I build scalable web and mobile applications with modern technologies and produc
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://www.epiphra.com/"><img src="https://gauravshresthh.github.io/img/cards/epiphra.jpg" alt="Epiphra screenshot" width="100%"></a><br><b><a href="https://www.epiphra.com/">Epiphra</a></b><br>AI voice and text assistant for understanding relationships. Led it from architecture to App Store release.</td>
-<td width="50%" valign="top"><a href="https://apps.apple.com/us/app/afterlight-ai/id6769384491"><img src="https://gauravshresthh.github.io/img/cards/afterlight.jpg" alt="Afterlight screenshot" width="100%"></a><br><b><a href="https://apps.apple.com/us/app/afterlight-ai/id6769384491">Afterlight</a></b><br>Reflective journaling app with AI-generated visuals. Built the AI pipeline and an iOS prototype in two weeks.</td>
+<td width="50%" valign="top"><a href="https://gauravshresthh.github.io/work/epiphra/"><img src="https://gauravshresthh.github.io/img/cards/epiphra.jpg?v=2" alt="Epiphra screenshot" width="100%"></a><br><b><a href="https://gauravshresthh.github.io/work/epiphra/">Epiphra</a></b><br>AI voice and text assistant for understanding relationships. Led it from architecture to App Store release.</td>
+<td width="50%" valign="top"><a href="https://gauravshresthh.github.io/work/afterlight/"><img src="https://gauravshresthh.github.io/img/cards/afterlight.jpg?v=2" alt="Afterlight screenshot" width="100%"></a><br><b><a href="https://gauravshresthh.github.io/work/afterlight/">Afterlight</a></b><br>Reflective journaling app with AI-generated visuals. Built the AI pipeline and an iOS prototype in two weeks.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://apps.apple.com/us/app/artizanai/id6451500125"><img src="https://gauravshresthh.github.io/img/cards/artizan.jpg" alt="Artizan screenshot" width="100%"></a><br><b><a href="https://apps.apple.com/us/app/artizanai/id6451500125">Artizan</a></b><br>Art market app for discovery, valuation and auctions. Led the mobile app and Node.js data services.</td>
-<td width="50%" valign="top"><a href="https://metalboxai.com/"><img src="https://gauravshresthh.github.io/img/cards/metalbox.jpg" alt="Metalbox AI screenshot" width="100%"></a><br><b><a href="https://metalboxai.com/">Metalbox AI</a></b><br>Multiple AI models, one subscription. Personal project, built end to end.</td>
+<td width="50%" valign="top"><a href="https://gauravshresthh.github.io/work/newtree-social/"><img src="https://gauravshresthh.github.io/img/cards/newtree.jpg?v=2" alt="NewTree Social screenshot" width="100%"></a><br><b><a href="https://gauravshresthh.github.io/work/newtree-social/">NewTree Social</a></b><br>Local events app: discover, reserve and host meetups. Led the product, built in React Native.</td>
+<td width="50%" valign="top"><a href="https://gauravshresthh.github.io/work/artizan/"><img src="https://gauravshresthh.github.io/img/cards/artizan.jpg?v=2" alt="Artizan screenshot" width="100%"></a><br><b><a href="https://gauravshresthh.github.io/work/artizan/">Artizan</a></b><br>Art market app for discovery, valuation and auctions. Led the mobile app and Node.js data services.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://www.careerai.io/"><img src="https://gauravshresthh.github.io/img/cards/careerai.jpg" alt="CareerAI screenshot" width="100%"></a><br><b><a href="https://www.careerai.io/">CareerAI</a></b><br>AI resume and cover letter builder. Senior engineer on React, Node.js and OpenAI.</td>
-<td width="50%" valign="top"><a href="https://www.hamroservice.com.np/"><img src="https://gauravshresthh.github.io/img/cards/hamro.jpg" alt="Hamro Service screenshot" width="100%"></a><br><b><a href="https://www.hamroservice.com.np/">Hamro Service</a></b><br>Local marketplace for Nepal, on the web and Android.</td>
+<td width="50%" valign="top"><a href="https://gauravshresthh.github.io/work/metalbox-ai/"><img src="https://gauravshresthh.github.io/img/cards/metalbox.jpg?v=2" alt="Metalbox AI screenshot" width="100%"></a><br><b><a href="https://gauravshresthh.github.io/work/metalbox-ai/">Metalbox AI</a></b><br>Multiple AI models, one subscription. Personal project, built end to end.</td>
+<td width="50%" valign="top"><a href="https://gauravshresthh.github.io/work/careerai/"><img src="https://gauravshresthh.github.io/img/cards/careerai.jpg?v=2" alt="CareerAI screenshot" width="100%"></a><br><b><a href="https://gauravshresthh.github.io/work/careerai/">CareerAI</a></b><br>AI resume and cover letter builder. Senior engineer on React, Node.js and OpenAI.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://gauravshresthh.github.io/work/hamro-service/"><img src="https://gauravshresthh.github.io/img/cards/hamro.jpg?v=2" alt="Hamro Service screenshot" width="100%"></a><br><b><a href="https://gauravshresthh.github.io/work/hamro-service/">Hamro Service</a></b><br>Local marketplace for Nepal, on the web and Android.</td>
+<td width="50%" valign="top"><a href="https://gauravshresthh.github.io/work/vogue-hong-kong/"><img src="https://gauravshresthh.github.io/img/cards/vogue.jpg?v=2" alt="Vogue Hong Kong screenshot" width="100%"></a><br><b><a href="https://gauravshresthh.github.io/work/vogue-hong-kong/">Vogue Hong Kong</a></b><br>Migrated the publishing platform and 890 GB of media from AWS to DigitalOcean.</td>
 </tr>
 </table>
-
-**[Vogue Hong Kong](https://www.voguehk.com/zh/)**: migrated the publishing platform and 890 GB of media from AWS to DigitalOcean.
 
 **[See the full portfolio](https://gauravshresthh.github.io/)**
 
