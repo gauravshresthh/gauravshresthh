@@ -64,4 +64,7 @@ SaaS products, EdTech platforms, AI-powered applications and mobile-first startu
 
 ## Connect With Me
 
-[LinkedIn](https://www.linkedin.com/in/gauravshresthh) | [Portfolio](https://gauravshresthh.github.io/portfolio/) | [Email](mailto:gauravshresthh@gmail.com)
+- GitHub: https://github.com/gauravshresthh
+- LinkedIn: https://www.linkedin.com/in/gauravshresthh
+- Portfolio: https://gauravshresthh.github.io/portfolio/
+- Email: gauravshresthh@gmail.com
