@@ -15,14 +15,24 @@ I build scalable web and mobile applications with modern technologies and produc
 
 ## Featured Work
 
-| Project | What it is | My role |
-|---|---|---|
-| **Epiphra** | AI voice and text assistant for understanding relationships | Led it from architecture to App Store release |
-| **Afterlight** | Reflective journaling app with AI-generated visuals | Built the AI pipeline; iOS prototype in 2 weeks |
-| **Artizan** | Art market app for discovery, valuation and auctions | Led the mobile app and Node.js data services |
-| **[Metalbox AI](https://metalboxai.com/)** | Multiple AI models, one subscription | Personal project, built end to end |
-| **[CareerAI](https://www.careerai.io/)** | AI resume and cover letter builder | Senior engineer, React, Node.js and OpenAI |
-| **[Vogue Hong Kong](https://www.voguehk.com/zh/)** | Publishing platform | Migrated 890 GB from AWS to DigitalOcean |
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://www.epiphra.com/"><img src="https://gauravshresthh.github.io/img/cards/epiphra.jpg" alt="Epiphra screenshot" width="100%"></a><br><b><a href="https://www.epiphra.com/">Epiphra</a></b><br>AI voice and text assistant for understanding relationships. Led it from architecture to App Store release.</td>
+<td width="50%" valign="top"><a href="https://apps.apple.com/us/app/afterlight-ai/id6769384491"><img src="https://gauravshresthh.github.io/img/cards/afterlight.jpg" alt="Afterlight screenshot" width="100%"></a><br><b><a href="https://apps.apple.com/us/app/afterlight-ai/id6769384491">Afterlight</a></b><br>Reflective journaling app with AI-generated visuals. Built the AI pipeline and an iOS prototype in two weeks.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://apps.apple.com/us/app/artizanai/id6451500125"><img src="https://gauravshresthh.github.io/img/cards/artizan.jpg" alt="Artizan screenshot" width="100%"></a><br><b><a href="https://apps.apple.com/us/app/artizanai/id6451500125">Artizan</a></b><br>Art market app for discovery, valuation and auctions. Led the mobile app and Node.js data services.</td>
+<td width="50%" valign="top"><a href="https://metalboxai.com/"><img src="https://gauravshresthh.github.io/img/cards/metalbox.jpg" alt="Metalbox AI screenshot" width="100%"></a><br><b><a href="https://metalboxai.com/">Metalbox AI</a></b><br>Multiple AI models, one subscription. Personal project, built end to end.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://www.careerai.io/"><img src="https://gauravshresthh.github.io/img/cards/careerai.jpg" alt="CareerAI screenshot" width="100%"></a><br><b><a href="https://www.careerai.io/">CareerAI</a></b><br>AI resume and cover letter builder. Senior engineer on React, Node.js and OpenAI.</td>
+<td width="50%" valign="top"><a href="https://www.hamroservice.com.np/"><img src="https://gauravshresthh.github.io/img/cards/hamro.jpg" alt="Hamro Service screenshot" width="100%"></a><br><b><a href="https://www.hamroservice.com.np/">Hamro Service</a></b><br>Local marketplace for Nepal, on the web and Android.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://the-code-squad-au.vercel.app/"><img src="https://gauravshresthh.github.io/img/cards/codesquad.jpg" alt="The Code Squad screenshot" width="100%"></a><br><b><a href="https://the-code-squad-au.vercel.app/">The Code Squad</a></b><br>Website of an Australian software studio, built with Next.js and TypeScript.</td>
+<td width="50%" valign="top"><b><a href="https://www.voguehk.com/zh/">Vogue Hong Kong</a></b><br>Migrated the publishing platform and 890 GB of media from AWS to DigitalOcean.<br><br><b><a href="https://gauravshresthh.github.io/">See the full portfolio</a></b></td>
+</tr>
+</table>
 
 ## Tech Stack
 
@@ -66,5 +76,5 @@ SaaS products, EdTech platforms, AI-powered applications and mobile-first startu
 
 - GitHub: https://github.com/gauravshresthh
 - LinkedIn: https://www.linkedin.com/in/gauravshresthh
-- Portfolio: https://gauravshresthh.github.io/portfolio/
+- Portfolio: https://gauravshresthh.github.io/
 - Email: gauravshresthh@gmail.com
