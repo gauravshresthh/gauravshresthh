@@ -1,45 +1,85 @@
-# Gaurav Shrestha
+<!-- Animated Typing Header -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=800&color=3B82F6&center=true&vCenter=true&width=900&lines=Hi+there+%F0%9F%91%8B+I'm+Gaurav+Shrestha;Full-Stack+Developer;SaaS+Builder;Product-Focused+Engineer;Shipping+Scalable+Systems+to+Production" />
+</p>
 
-**Software Engineer · Full-Stack Developer · Team Lead**<br>
-Kathmandu, Nepal · Working remotely with international teams
+<!-- Profile Views Counter -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=gauravshresthh&label=Profile%20views&color=0e75b6&style=flat" />
+</p>
 
-I build web apps, mobile apps and backend APIs, with a focus on AI-powered products. Over 8+ years I've worked across the stack with Node.js, Python, React, React Native and TypeScript, and taken products from architecture through to launch and support.
+---
 
-I currently lead development at **Inseed.dev**, building AI-powered mobile apps with React Native.
+# 🚀 About Me
 
-[LinkedIn](https://www.linkedin.com/in/gauravshresthh) · [Email](mailto:gauravshresthh@gmail.com) · [Portfolio](https://gauravshresthh.github.io/portfolio/)
+Full-Stack Developer | SaaS Builder | Product-Focused Engineer  
 
-## Selected work
+I build scalable web and mobile applications with modern technologies and production-ready architecture.
 
-| Project | What it is | My part |
-|---|---|---|
-| **Epiphra** | AI voice and text assistant for understanding relationships | Led development from architecture to App Store release, using React Native and Google Gemini |
-| **Afterlight** | Reflective journaling app that turns voice and text into a visual archive | Designed the AI reflection pipeline; delivered the iOS prototype in two weeks |
-| **Artizan** | Art market app for discovery, valuation and auctions | Led the mobile app and the Node.js services that gather market data |
-| **[Metalbox AI](https://metalboxai.com/)** | One subscription for chatting with multiple AI models | Personal project, built end to end with Next.js, Node.js and Python |
-| **[CareerAI](https://www.careerai.io/)** | AI resume and cover letter builder | Senior engineer on the React, Node.js and OpenAI stack |
-| **[Vogue Hong Kong](https://www.voguehk.com/zh/)** | Publishing platform | Moved the infrastructure and 890 GB of assets from AWS to DigitalOcean |
+---
 
-## Tech stack
+## 🔥 Contribution Streak
 
-| Area | Tools |
-|---|---|
-| **Languages** | TypeScript, JavaScript, Python |
-| **Frontend and mobile** | React, Next.js, React Native, Expo, Redux, Tailwind CSS |
-| **Backend** | Node.js, Express, FastAPI, Flask, REST APIs, microservices |
-| **AI** | OpenAI, Google Gemini, prompt design, voice and chat assistants |
-| **Data** | PostgreSQL, MySQL, MongoDB, Firestore, Redis |
-| **Cloud and DevOps** | AWS, Google Cloud, Azure, Vercel, Docker, Kubernetes, CI/CD |
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=gauravshresthh&theme=tokyonight" />
+</p>
 
-## Experience
+---
 
-| Period | Company | Role |
-|---|---|---|
-| 2025 – present | Inseed.dev | Team Lead / Full-Stack Engineer |
-| Dec 2024 – Jan 2025 | Milologic | Team Lead / Full-Stack Engineer |
-| 2022 – 2024 | Maven Solutions | Senior Software Engineer |
-| 2021 – 2022 | EB Pearls | Senior Backend Developer |
-| 2020 – 2021 | Treeleaf.ai | React Developer |
-| 2017 – 2020 | Hash Technologies, Corpola Tech, BlendWit | Full-Stack and React Developer |
+## 📈 Activity Graph
 
-Most of my professional work is in private repositories.
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gauravshresthh&theme=tokyo-night" />
+</p>
+
+---
+
+## 🔭 Currently Working On
+- Building scalable SaaS platforms  
+- Mobile apps using React Native & Expo  
+- AI-assisted development workflows  
+- Multi-tenant backend systems  
+
+---
+
+## 🌱 Currently Learning
+- Advanced system design  
+- AI integrations in real-world applications  
+- Performance optimization  
+- Clean architecture patterns  
+
+---
+
+## 🛠 Tech Stack
+
+### Frontend
+React • Next.js • React Native • Expo  
+
+### Backend
+Node.js • Express  
+
+### Database
+PostgreSQL • Supabase  
+
+### Tools & Practices
+REST APIs • Authentication Systems • CI/CD • Production Deployments  
+
+---
+
+## 👯 Open To Collaborate On
+- SaaS products  
+- EdTech platforms  
+- AI-powered applications  
+- Mobile-first startups  
+
+---
+
+## 📫 Connect With Me
+- GitHub: https://github.com/gauravshresthh  
+- LinkedIn: https://www.linkedin.com/in/gauravshresthh
+- Email: gauravshresthh@gmail.com  
+
+---
+
+## ⚡ Fun Fact
+I focus on shipping clean, scalable, production-ready systems, not just writing code.
