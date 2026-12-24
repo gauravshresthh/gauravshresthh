@@ -1,6 +1,6 @@
 # Gaurav Shrestha
 
-**Software Engineer · Full-Stack Developer · Team Lead**
+**Software Engineer · Full-Stack Developer · Team Lead**<br>
 Kathmandu, Nepal · Working remotely with international teams
 
 I build web apps, mobile apps and backend APIs, with a focus on AI-powered products. Over 8+ years I've worked across the stack with Node.js, Python, React, React Native and TypeScript, and taken products from architecture through to launch and support.
@@ -22,7 +22,7 @@ I currently lead development at **Inseed.dev**, building AI-powered mobile apps 
 
 ## Tech stack
 
-| | |
+| Area | Tools |
 |---|---|
 | **Languages** | TypeScript, JavaScript, Python |
 | **Frontend and mobile** | React, Next.js, React Native, Expo, Redux, Tailwind CSS |
