@@ -28,11 +28,11 @@ I build scalable web and mobile applications with modern technologies and produc
 <td width="50%" valign="top"><a href="https://www.careerai.io/"><img src="https://gauravshresthh.github.io/img/cards/careerai.jpg" alt="CareerAI screenshot" width="100%"></a><br><b><a href="https://www.careerai.io/">CareerAI</a></b><br>AI resume and cover letter builder. Senior engineer on React, Node.js and OpenAI.</td>
 <td width="50%" valign="top"><a href="https://www.hamroservice.com.np/"><img src="https://gauravshresthh.github.io/img/cards/hamro.jpg" alt="Hamro Service screenshot" width="100%"></a><br><b><a href="https://www.hamroservice.com.np/">Hamro Service</a></b><br>Local marketplace for Nepal, on the web and Android.</td>
 </tr>
-<tr>
-<td width="50%" valign="top"><a href="https://the-code-squad-au.vercel.app/"><img src="https://gauravshresthh.github.io/img/cards/codesquad.jpg" alt="The Code Squad screenshot" width="100%"></a><br><b><a href="https://the-code-squad-au.vercel.app/">The Code Squad</a></b><br>Website of an Australian software studio, built with Next.js and TypeScript.</td>
-<td width="50%" valign="top"><b><a href="https://www.voguehk.com/zh/">Vogue Hong Kong</a></b><br>Migrated the publishing platform and 890 GB of media from AWS to DigitalOcean.<br><br><b><a href="https://gauravshresthh.github.io/">See the full portfolio</a></b></td>
-</tr>
 </table>
+
+**[Vogue Hong Kong](https://www.voguehk.com/zh/)**: migrated the publishing platform and 890 GB of media from AWS to DigitalOcean.
+
+**[See the full portfolio](https://gauravshresthh.github.io/)**
 
 ## Tech Stack
 
